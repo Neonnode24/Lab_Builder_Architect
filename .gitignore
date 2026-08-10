@@ -1,0 +1,24 @@
+# Local / private
+.env
+.env.*
+!.env.example
+*.pyc
+__pycache__/
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Built outputs and local runs
+output/*
+!output/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+~$*
+
+# Do not commit private academic or personal materials
+private/
+school/
+*.submission.docx
